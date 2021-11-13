@@ -25,4 +25,6 @@ Choose Miniconda if you:
 2. Do not have time or disk space to install over 1,500 packages at once.
 3. Want fast access to Python and the conda commands and you wish to sort out the other programs later.
 
-Download either Anaconda or Miniconda*
+Download either Anaconda or Miniconda:
+
+* For Anaconda, you 
