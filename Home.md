@@ -13,13 +13,16 @@ Miniconda
 It only installs conda environment with basic python packages. You can install all the other packages or tools later.
 
 ## What should you choose? Anaconda or Miniconda?
-* Choose Anaconda if you:
+Choose Anaconda if you:
 1. Are new to conda or Python.
 2. Like the convenience of having Python and over 1,500 scientific packages automatically installed at once.
 3. Have the time and disk space---a few minutes and 3 GB.
 4. Do not want to individually install each of the packages you want to use.
 5.  Wish to use a curated and vetted set of packages.
-* Choose Miniconda if you:
+
+Choose Miniconda if you:
 1. Do not mind installing each of the packages you want to use individually.
 2. Do not have time or disk space to install over 1,500 packages at once.
 3. Want fast access to Python and the conda commands and you wish to sort out the other programs later.
+
+Download either Anaconda or Miniconda*
