@@ -8,7 +8,7 @@ First, a conda distribution must be installed.
 
 There are two versions you can choose from.
 Anaconda
-Comes with a lot of python modules preinstalled (numpy, pandas, matplotlib etc.). You can choose this if you have enough disk space on your disk. Also, it installs anaconda-navigator which has various tools such as DataLore, JupyterLab & Notebook, Spyder IDE, VS Code, etc.  
+It comes with a lot of python modules preinstalled (numpy, pandas, matplotlib etc.). You can choose this if you have enough disk space on your disk. Also, it installs anaconda-navigator which has various tools such as DataLore, JupyterLab & Notebook, Spyder IDE, VS Code, etc.  
 Miniconda
 It only installs conda environment with basic python packages. You can install all the other packages or tools later.
 
@@ -18,7 +18,7 @@ Choose Anaconda if you:
 2. Like the convenience of having Python and over 1,500 scientific packages automatically installed at once.
 3. Have the time and disk space---a few minutes and 3 GB.
 4. Do not want to individually install each of the packages you want to use.
-5.  Wish to use a curated and vetted set of packages.
+5. Wish to use a curated and vetted set of packages.
 
 Choose Miniconda if you:
 1. Do not mind installing each of the packages you want to use individually.
@@ -27,4 +27,7 @@ Choose Miniconda if you:
 
 Download either Anaconda or Miniconda:
 
-* For Anaconda, you 
+* For Anaconda, you can either choose graphical or command line installer (https://www.anaconda.com/products/individual#macos 
+). 
+* Direct link for 2021.05 version > https://repo.anaconda.com/archive/Anaconda3-2021.05-MacOSX-x86_64.sh
+ 
