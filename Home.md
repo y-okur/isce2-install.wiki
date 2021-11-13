@@ -1,1 +1,25 @@
-# Manual for ISCE Installation
+# Manual for ISCE installation with Anaconda / Miniconda
+
+There are several ways to install ISCE on MacOS Machine with Anaconda / Miniconda.
+* Install from conda-forge repositories
+* Build from source code with cmake
+
+First, a conda distribution must be installed.
+
+There are two versions you can choose from.
+Anaconda
+Comes with a lot of python modules preinstalled (numpy, pandas, matplotlib etc.). You can choose this if you have enough disk space on your disk. Also, it installs anaconda-navigator which has various tools such as DataLore, JupyterLab & Notebook, Spyder IDE, VS Code, etc.  
+Miniconda
+It only installs conda environment with basic python packages. You can install all the other packages or tools later.
+
+## What should you choose? Anaconda or Miniconda?
+Choose Anaconda if you:
+	Are new to conda or Python.
+	Like the convenience of having Python and over 1,500 scientific packages automatically installed at once.
+	Have the time and disk space---a few minutes and 3 GB.
+	Do not want to individually install each of the packages you want to use.
+	Wish to use a curated and vetted set of packages.
+Choose Miniconda if you:
+	Do not mind installing each of the packages you want to use individually.
+	Do not have time or disk space to install over 1,500 packages at once.
+	Want fast access to Python and the conda commands and you wish to sort out the other programs later.
