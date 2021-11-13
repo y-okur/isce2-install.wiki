@@ -28,9 +28,11 @@ Choose Miniconda if you:
 Download either Anaconda or Miniconda:
 
 For Anaconda:
-* For Anaconda, you can either choose graphical or command line installer (https://www.anaconda.com/products/individual#macos 
-). 
+* You can either choose graphical or command line installer from >https://www.anaconda.com/products/individual#macos 
+ 
 * Direct link for 2021.05 version > https://repo.anaconda.com/archive/Anaconda3-2021.05-MacOSX-x86_64.sh
 * Make sure to verify hash code after downloading. Link to check hash codes > https://docs.anaconda.com/anaconda/install/hashes/index.html 
-Run `shasum -a 256 filename` on the terminal.
- 
+* Run `shasum -a 256 filename` on the terminal.
+
+For Miniconda:
+* You can either choose graphical or command line installer form > https://docs.conda.io/en/latest/miniconda.html
