@@ -36,3 +36,15 @@ For Anaconda:
 
 For Miniconda:
 * You can either choose graphical or command line installer form > https://docs.conda.io/en/latest/miniconda.html
+* Direct link for latest version > https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-x86_64.sh
+
+## Installling Anaconda / Miniconda
+* Run `bash Miniconda3-latest-MacOSX-x86_64.sh` or `bash Anaconda3-2021.05-MacOSX-x86_64.sh` on the terminal to install from command line.
+* Choose "yes" for prompts. This will install Anaconda / Miniconda in your home directory.
+
+## Checking the Installation
+The installation will write conda initialize in your default shell profile. You can find the shell profile in your home directory by running:
+`cd
+la -la`
+
+
