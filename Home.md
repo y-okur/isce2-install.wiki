@@ -26,25 +26,25 @@ Choose Miniconda if you:
 2. Do not have time or disk space to install over 1,500 packages at once.
 3. Want fast access to Python and the conda commands and you wish to sort out the other programs later.
 
+## Installing Anaconda / Miniconda
 Download either Anaconda or Miniconda:
 
-For Anaconda:
+### 1. Anaconda:
 * You can either choose graphical or command line installer from >https://www.anaconda.com/products/individual#macos 
  
 * Direct link for 2021.05 version > https://repo.anaconda.com/archive/Anaconda3-2021.05-MacOSX-x86_64.sh
 * Make sure to verify hash code after downloading. Link to check hash codes > https://docs.anaconda.com/anaconda/install/hashes/index.html 
 * Run `shasum -a 256 filename` on the terminal.
 
-For Miniconda:
+### 2. Miniconda:
 * You can either choose graphical or command line installer from > https://docs.conda.io/en/latest/miniconda.html
 * Direct link for latest version > https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-x86_64.sh
 * Hash codes are also written on the download page.
 
-## Installling Anaconda / Miniconda
 * Use the graphical installer or run `bash Miniconda3-latest-MacOSX-x86_64.sh` or `bash Anaconda3-2021.05-MacOSX-x86_64.sh` on the terminal to install from the command line.
 * Choose "yes" for prompts. This will install Anaconda / Miniconda in your home directory.
 
-### Checking the Installation
+### 3. Checking the Installation
 The installation will write conda initialize in your default shell profile. You can find the shell profile in your home directory by running:
 ```
 cd  
@@ -89,7 +89,7 @@ Run `which python` and `which python3` to make sure the python is running throug
 If not, check your path `sudo nano /etc/paths` and make sure to comment other python paths.  
 Also check shell profiles (.bash_profile, .bashrc, .profile, .zshrc) and and comment python paths other than anaconda / miniconda.  
 
-### Basic Conda Commands
+### 4. Basic Conda Commands
 When you open a new terminal you should see (base) at the beginning of the prompt. Some useful conda commands are:  
 `conda list`  shows installed packages  
 `conda info --envs`  shows available environments  
@@ -100,7 +100,7 @@ When you open a new terminal you should see (base) at the beginning of the promp
   
 We use environment because we can create separate python builds (different versions or with different modules) on the same machine without messing up the paths. This way you can activate which environment you want to work with and keep track of module versions, compatibility, etc.
 
-## Installing ISCE
+## ISCE
 
 There are two ways to install ISCE with anaconda / miniconda.
 ### 1. Installing from conda-forge repositories.  
