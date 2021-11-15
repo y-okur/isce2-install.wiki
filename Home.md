@@ -1,4 +1,4 @@
-# Manual for ISCE installation with Anaconda / Miniconda
+# Manual for ISCE installation with Anaconda / Miniconda (MacOS)
 
 
 There are several ways to install ISCE on MacOS Machine with Anaconda / Miniconda.
