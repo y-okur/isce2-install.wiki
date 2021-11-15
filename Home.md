@@ -183,6 +183,6 @@ Close & reopen the terminal and activate the "isce2" environment. Then run:
 conda activate isce2
 topsApp.py -h
 ```
-This should you a introduction text of topsApp.py module and details about parameters.
+This should give you an introduction text of topsApp.py module and details about its parameters.
   
-For more information about ISCE, please check its github page > https://github.com/isce-framework/isce2
+For more information about ISCE, please check the github page of ISCE > https://github.com/isce-framework/isce2
