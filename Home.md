@@ -44,7 +44,7 @@ For Miniconda:
 * Use the graphical installer or run `bash Miniconda3-latest-MacOSX-x86_64.sh` or `bash Anaconda3-2021.05-MacOSX-x86_64.sh` on the terminal to install from the command line.
 * Choose "yes" for prompts. This will install Anaconda / Miniconda in your home directory.
 
-## Checking the Installation
+### Checking the Installation
 The installation will write conda initialize in your default shell profile. You can find the shell profile in your home directory by running:
 ```
 cd  
@@ -89,7 +89,7 @@ Run `which python` and `which python3` to make sure the python is running throug
 If not, check your path `sudo nano /etc/paths` and make sure to comment other python paths.  
 Also check shell profiles (.bash_profile, .bashrc, .profile, .zshrc) and and comment python paths other than anaconda / miniconda.  
 
-## Basic Conda Commands
+### Basic Conda Commands
 When you open a new terminal you should see (base) at the beginning of the prompt. Some useful conda commands are:  
 `conda list`  shows installed packages  
 `conda info --envs`  shows available environments  
