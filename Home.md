@@ -36,7 +36,7 @@ For Anaconda:
 * Run `shasum -a 256 filename` on the terminal.
 
 For Miniconda:
-* You can either choose graphical or command line installer form > https://docs.conda.io/en/latest/miniconda.html
+* You can either choose graphical or command line installer from > https://docs.conda.io/en/latest/miniconda.html
 * Direct link for latest version > https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-x86_64.sh
 * Hash codes are also written on the download page.
 
