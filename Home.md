@@ -8,9 +8,9 @@ There are several ways to install ISCE on MacOS Machine with Anaconda / Minicond
 First, a conda distribution must be installed.
 
 There are two versions you can choose from.  
-1. Anaconda:  
+1. Anaconda  
 It comes with a lot of python modules preinstalled (numpy, pandas, matplotlib etc.). You can choose this if you have enough disk space. Also, it comes with anaconda-navigator which has various tools such as DataLore, JupyterLab & Notebook, Spyder IDE, VS Code, etc.  
-2. Miniconda:  
+2. Miniconda  
 It only installs conda environment with basic python packages. You can install all the other packages or tools later.
 
 ## What should you choose? Anaconda or Miniconda?
